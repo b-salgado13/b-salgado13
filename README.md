@@ -16,15 +16,13 @@ Building data-driven models for complex systems — from physics to real-world a
 
 ---
 
-<<<<<<< HEAD
 ## 🌍 Working Locations
 
 Barcelona, Spain             |  Queretaro, Mexico (remotely)
 :-------------------------:|:-------------------------:
 <img src="images/Barcelona_map.png" alt="Barcelona" width="400"/>  |  <img src="images/Santiago_Queretaro_map.png" alt="Queretaro" width="400"/>
 
-=======
->>>>>>> bad5444c5316a4750d2e72d3f94c44bde11d827d
+
 ## 🧩 What I Do
 
 - ⚙️ Build **computational models** (ODEs, simulations, multi-scale systems)
